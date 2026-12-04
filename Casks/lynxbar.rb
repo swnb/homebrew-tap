@@ -1,6 +1,6 @@
 cask "lynxbar" do
-  version "0.1.0"
-  sha256 "c846a06609bf26a185e454b138d279fa4ce3418df727b9f97af3858c0308b9ab"
+  version "0.3.0"
+  sha256 "11ed5963aed1b6922a0130f7b92d65f9c6664bf9a5f7bc740f59e8677cae6050"
 
   url "https://github.com/swnb/lynxbar/releases/download/v#{version}/LynxBar-#{version}-universal-unsigned.dmg"
   name "LynxBar"
@@ -12,7 +12,7 @@ cask "lynxbar" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: ">= :sonoma"
 
   app "LynxBar.app"
 
